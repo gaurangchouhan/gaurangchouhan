@@ -31,42 +31,9 @@
 <!-- B. ABOUT ME -->
 ## `01` // About Me
 
-```java
-package com.gaurang.profile;
-
-import java.util.List;
-
-public class GaurangChouhan {
-
-    private final String name      = "Gaurang Chouhan";
-    private final String role      = "Java Backend Developer";
-    private final String education = "B.Tech in Computer Science Engineering";
-    private final String location  = "India";
-
-    private final List<String> technicalInterests = List.of(
-        "Backend Architecture & RESTful APIs",
-        "Real-Time Systems (WebSockets, STOMP, WebRTC)",
-        "AI-Integrated Developer & Academic Workflows",
-        "Data Structures & Algorithmic Problem Solving"
-    );
-
-    private final List<String> coreTechnologies = List.of(
-        "Java (11 / 17 / 21)", "Spring Boot", "Spring Security", "Spring Data JPA",
-        "Servlets & JSP", "JDBC", "PostgreSQL", "MongoDB", "MySQL", "React", "TypeScript"
-    );
-
-    private final List<String> currentlyLearning = List.of(
-        "Spring Security", "Microservices", "Docker", "System Design"
-    );
-
-    private final String collaborationInterests =
-        "Open to collaborating on Java/Spring Boot backends, full-stack systems, and AI-powered tools.";
-
-    public String funFact() {
-        return "99% of my debugging breakthroughs happen right after checking one missing @Bean or CORS rule.";
-    }
-}
-```
+<div align="center">
+  <img src="./assets/about-me.svg" width="100%" alt="Gaurang Chouhan — Java Backend Developer Profile Card" />
+</div>
 
 ---
 
