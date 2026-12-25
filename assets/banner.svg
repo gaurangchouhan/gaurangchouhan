@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" role="img" aria-label="Gaurang Chouhan - Java Backend Developer Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="48%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111936" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="82%" cy="26%" r="52%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowPurple" cx="18%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="45%" stop-color="#E2E8F0" />
+      <stop offset="80%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.75" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.9" stroke-opacity="0.55" />
+      <circle cx="40" cy="40" r="1.1" fill="#38BDF8" fill-opacity="0.28" />
+    </pattern>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -36; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .dot-pulse { animation: pulseDot 2.4s ease-in-out infinite; transform-origin: center; }
+    .flow-line { stroke-dasharray: 6 6; animation: dashFlow 2.2s linear infinite; }
+    .float-card { animation: floatSlow 5s ease-in-out infinite; }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="400" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="400" rx="18" fill="url(#gridPattern)" />
+  <rect width="1200" height="400" rx="18" fill="url(#glowCyan)" />
+  <rect width="1200" height="400" rx="18" fill="url(#glowPurple)" />
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="398" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Top Subtle Accent Bar -->
+  <rect x="64" y="1" width="260" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+  <!-- Left Content Area -->
+  <g transform="translate(68, 66)">
+    <!-- Role Pill -->
+    <g>
+      <rect width="420" height="34" rx="17" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2" />
+      <circle cx="20" cy="17" r="5" fill="#22D3EE" filter="url(#softGlow)">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="36" y="21.5" fill="#E2E8F0" font-size="12" font-weight="600" letter-spacing="1.2" class="mono">
+        JAVA BACKEND DEVELOPER • PROBLEM SOLVER
+      </text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="0" y="96" fill="url(#nameGrad)" font-size="56" font-weight="800" letter-spacing="-1.2" class="sans">
+      GAURANG CHOUHAN
+    </text>
+
+    <!-- Tagline -->
+    <text x="0" y="138" fill="url(#accentGrad)" font-size="16" font-weight="700" letter-spacing="1.8" class="mono">
+      BUILDING BACKEND SYSTEMS  |  EXPLORING AI  |  SOLVING PROBLEMS
+    </text>
+
+    <!-- Education & Location -->
+    <text x="0" y="176" fill="#94A3B8" font-size="15" font-weight="400" class="sans">
+      B.Tech Computer Science Engineering  •  Software Engineering Enthusiast  •  India
+    </text>
+
+    <text x="0" y="204" fill="#64748B" font-size="13.5" font-weight="500" class="mono">
+      Spring Boot  •  REST APIs  •  Real-Time WebSockets  •  Databases &amp; AI Workflows
+    </text>
+
+    <!-- Bottom Focus Pills -->
+    <g transform="translate(0, 232)">
+      <g>
+        <rect width="142" height="36" rx="9" fill="#0F172A" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1" />
+        <circle cx="18" cy="18" r="4" fill="#22D3EE" />
+        <text x="32" y="22.5" fill="#E0F2FE" font-size="12.5" font-weight="600" class="mono">Java 17 / 21</text>
+      </g>
+
+      <g transform="translate(156, 0)">
+        <rect width="154" height="36" rx="9" fill="#0F172A" fill-opacity="0.88" stroke="#1E3A5F" stroke-width="1" />
+        <circle cx="18" cy="18" r="4" fill="#3B82F6" />
+        <text x="32" y="22.5" fill="#DBEAFE" font-size="12.5" font-weight="600" class="mono">Spring Boot 3</text>
+      </g>
+
+      <g transform="translate(324, 0)">
+        <rect width="156" height="36" rx="9" fill="#0F172A" fill-opacity="0.88" stroke="#3B2D66" stroke-width="1" />
+        <circle cx="18" cy="18" r="4" fill="#A855F7" />
+        <text x="32" y="22.5" fill="#F3E8FF" font-size="12.5" font-weight="600" class="mono">System Design</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Side Backend Architecture Graphic -->
+  <g transform="translate(790, 48)">
+    <!-- Outer Orbit Ring -->
+    <circle cx="175" cy="148" r="118" fill="none" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="4 6" />
+    <circle cx="175" cy="148" r="82" fill="none" stroke="#1E3A5F" stroke-width="1" stroke-opacity="0.7" />
+
+    <!-- Animated Signal Connectors -->
+    <line x1="175" y1="148" x2="72" y2="66" stroke="#22D3EE" stroke-width="1.6" stroke-opacity="0.7" class="flow-line" />
+    <line x1="175" y1="148" x2="282" y2="66" stroke="#3B82F6" stroke-width="1.6" stroke-opacity="0.7" class="flow-line" />
+    <line x1="175" y1="148" x2="66" y2="230" stroke="#A855F7" stroke-width="1.6" stroke-opacity="0.7" class="flow-line" />
+    <line x1="175" y1="148" x2="286" y2="230" stroke="#38BDF8" stroke-width="1.6" stroke-opacity="0.7" class="flow-line" />
+
+    <!-- Animated Moving Packets -->
+    <circle r="3.5" fill="#22D3EE" filter="url(#softGlow)">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M 72 66 L 175 148" />
+    </circle>
+    <circle r="3.5" fill="#A855F7" filter="url(#softGlow)">
+      <animateMotion dur="3.1s" repeatCount="indefinite" path="M 175 148 L 286 230" />
+    </circle>
+    <circle r="3.5" fill="#3B82F6" filter="url(#softGlow)">
+      <animateMotion dur="2.9s" repeatCount="indefinite" path="M 282 66 L 175 148" />
+    </circle>
+
+    <!-- Central JVM / Spring Core Hexagon -->
+    <g transform="translate(175, 148)">
+      <circle r="44" fill="#0B1120" stroke="url(#accentGrad)" stroke-width="2" filter="url(#softGlow)" />
+      <circle r="52" fill="none" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.3">
+        <animate attributeName="r" values="46;58;46" dur="3.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="3.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="-4" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800" class="mono">JAVA</text>
+      <text x="0" y="14" text-anchor="middle" fill="#38BDF8" font-size="10.5" font-weight="600" class="mono">BACKEND</text>
+    </g>
+
+    <!-- Satellite Nodes -->
+    <g transform="translate(22, 42)">
+      <rect width="102" height="42" rx="10" fill="#0F172A" stroke="#22D3EE" stroke-width="1" stroke-opacity="0.6" />
+      <text x="51" y="25" text-anchor="middle" fill="#BAE6FD" font-size="11" font-weight="600" class="mono">REST / JWT</text>
+    </g>
+
+    <g transform="translate(230, 42)">
+      <rect width="108" height="42" rx="10" fill="#0F172A" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.6" />
+      <text x="54" y="25" text-anchor="middle" fill="#BFDBFE" font-size="11" font-weight="600" class="mono">WebSockets</text>
+    </g>
+
+    <g transform="translate(18, 208)">
+      <rect width="108" height="42" rx="10" fill="#0F172A" stroke="#A855F7" stroke-width="1" stroke-opacity="0.6" />
+      <text x="54" y="25" text-anchor="middle" fill="#E9D5FF" font-size="11" font-weight="600" class="mono">SQL / NoSQL</text>
+    </g>
+
+    <g transform="translate(234, 208)">
+      <rect width="104" height="42" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.6" />
+      <text x="52" y="25" text-anchor="middle" fill="#E0F2FE" font-size="11" font-weight="600" class="mono">AI Services</text>
+    </g>
+
+    <!-- Floating Terminal Pill -->
+    <g transform="translate(73, 272)">
+      <g class="float-card">
+        <rect width="204" height="42" rx="10" fill="#080D1B" stroke="#334155" stroke-width="1" />
+        <circle cx="16" cy="21" r="3.5" fill="#EF4444" />
+        <circle cx="28" cy="21" r="3.5" fill="#F59E0B" />
+        <circle cx="40" cy="21" r="3.5" fill="#10B981" />
+        <text x="54" y="25" fill="#38BDF8" font-size="11" font-weight="600" class="mono">HTTP 200 • Ready</text>
+      </g>
+    </g>
+  </g>
+</svg>

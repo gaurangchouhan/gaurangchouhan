@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="100%" role="img" aria-label="Gaurang Chouhan Technology Architecture Stack">
+  <defs>
+    <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#11182F" />
+    </linearGradient>
+
+    <linearGradient id="tsCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+
+    <linearGradient id="tsPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Canvas -->
+  <rect width="1000" height="390" rx="16" fill="url(#tsBg)" />
+  <rect x="1" y="1" width="998" height="388" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Title Strip -->
+  <text x="32" y="38" fill="#F8FAFC" font-size="17" font-weight="700" class="sans">ENGINEERING STACK &amp; ARCHITECTURE</text>
+  <text x="32" y="57" fill="#64748B" font-size="12" class="mono">Verified technologies powering my Java backend, full-stack, and AI repositories</text>
+  <line x1="32" y1="70" x2="968" y2="70" stroke="#1E293B" stroke-width="1" />
+
+  <!-- ROW 1: Languages + Backend -->
+  <!-- Card 1: Languages -->
+  <g transform="translate(32, 86)">
+    <rect width="456" height="98" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="24" rx="2" fill="#22D3EE" />
+    <text x="18" y="31" fill="#38BDF8" font-size="13" font-weight="700" class="mono">LANGUAGES</text>
+
+    <g transform="translate(16, 48)" font-size="11" font-weight="600" class="mono">
+      <rect x="0" y="0" width="90" height="30" rx="7" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="45" y="19" text-anchor="middle" fill="#E0F2FE">Java 17/21</text>
+
+      <rect x="98" y="0" width="90" height="30" rx="7" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.45" />
+      <text x="143" y="19" text-anchor="middle" fill="#DBEAFE">JavaScript</text>
+
+      <rect x="196" y="0" width="90" height="30" rx="7" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.45" />
+      <text x="241" y="19" text-anchor="middle" fill="#DBEAFE">TypeScript</text>
+
+      <rect x="294" y="0" width="52" height="30" rx="7" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.45" />
+      <text x="320" y="19" text-anchor="middle" fill="#F3E8FF">SQL</text>
+
+      <rect x="354" y="0" width="72" height="30" rx="7" fill="#0B1120" stroke="#64748B" stroke-opacity="0.45" />
+      <text x="390" y="19" text-anchor="middle" fill="#CBD5E1">HTML/CSS</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Backend -->
+  <g transform="translate(512, 86)">
+    <rect width="456" height="98" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="24" rx="2" fill="#3B82F6" />
+    <text x="18" y="31" fill="#60A5FA" font-size="13" font-weight="700" class="mono">BACKEND &amp; REAL-TIME</text>
+
+    <g transform="translate(18, 48)" font-size="11.5" font-weight="600" class="mono">
+      <rect x="0" y="0" width="102" height="30" rx="7" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="51" y="19" text-anchor="middle" fill="#E0F2FE">Spring Boot</text>
+
+      <rect x="110" y="0" width="114" height="30" rx="7" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.45" />
+      <text x="167" y="19" text-anchor="middle" fill="#DBEAFE">Servlets / JSP</text>
+
+      <rect x="232" y="0" width="94" height="30" rx="7" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.45" />
+      <text x="279" y="19" text-anchor="middle" fill="#F3E8FF">WebSockets</text>
+
+      <rect x="334" y="0" width="104" height="30" rx="7" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="386" y="19" text-anchor="middle" fill="#E0F2FE">JWT / OAuth2</text>
+    </g>
+  </g>
+
+  <!-- ROW 2: Databases + Frontend & Tools -->
+  <!-- Card 3: Databases -->
+  <g transform="translate(32, 200)">
+    <rect width="456" height="98" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#2E2656" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="24" rx="2" fill="#A855F7" />
+    <text x="18" y="31" fill="#C084FC" font-size="13" font-weight="700" class="mono">DATABASES &amp; PERSISTENCE</text>
+
+    <g transform="translate(16, 48)" font-size="11" font-weight="600" class="mono">
+      <rect x="0" y="0" width="92" height="30" rx="7" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.45" />
+      <text x="46" y="19" text-anchor="middle" fill="#DBEAFE">PostgreSQL</text>
+
+      <rect x="100" y="0" width="80" height="30" rx="7" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="140" y="19" text-anchor="middle" fill="#E0F2FE">MongoDB</text>
+
+      <rect x="188" y="0" width="74" height="30" rx="7" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.45" />
+      <text x="225" y="19" text-anchor="middle" fill="#E0F2FE">MySQL 8</text>
+
+      <rect x="270" y="0" width="156" height="30" rx="7" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.45" />
+      <text x="348" y="19" text-anchor="middle" fill="#F3E8FF">JPA / Hibernate / JDBC</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Tools & Frontend -->
+  <g transform="translate(512, 200)">
+    <rect width="456" height="98" rx="12" fill="#0F172A" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1.2" />
+    <rect x="0" y="14" width="4" height="24" rx="2" fill="#38BDF8" />
+    <text x="18" y="31" fill="#38BDF8" font-size="13" font-weight="700" class="mono">TOOLS, BUILD &amp; FRONTEND</text>
+
+    <g transform="translate(16, 48)" font-size="11" font-weight="600" class="mono">
+      <rect x="0" y="0" width="64" height="30" rx="7" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="32" y="19" text-anchor="middle" fill="#E0F2FE">Docker</text>
+
+      <rect x="72" y="0" width="60" height="30" rx="7" fill="#0B1120" stroke="#3B82F6" stroke-opacity="0.45" />
+      <text x="102" y="19" text-anchor="middle" fill="#DBEAFE">Maven</text>
+
+      <rect x="140" y="0" width="88" height="30" rx="7" fill="#0B1120" stroke="#64748B" stroke-opacity="0.45" />
+      <text x="184" y="19" text-anchor="middle" fill="#CBD5E1">Git / GitHub</text>
+
+      <rect x="236" y="0" width="90" height="30" rx="7" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.45" />
+      <text x="281" y="19" text-anchor="middle" fill="#E0F2FE">React + Vite</text>
+
+      <rect x="334" y="0" width="92" height="30" rx="7" fill="#0B1120" stroke="#A855F7" stroke-opacity="0.45" />
+      <text x="380" y="19" text-anchor="middle" fill="#F3E8FF">PDFBox / OCR</text>
+    </g>
+  </g>
+
+  <!-- ROW 3: Currently Exploring -->
+  <g transform="translate(32, 314)">
+    <rect width="936" height="54" rx="12" fill="#0B1226" stroke="url(#tsPurple)" stroke-width="1.3" />
+    <circle cx="24" cy="27" r="5" fill="#A855F7">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="40" y="31.5" fill="#E2E8F0" font-size="12.5" font-weight="700" class="mono">CURRENTLY EXPLORING:</text>
+
+    <g transform="translate(230, 12)" font-size="11.5" font-weight="600" class="mono">
+      <rect x="0" y="0" width="160" height="30" rx="7" fill="#171E3A" stroke="#22D3EE" stroke-opacity="0.55" />
+      <text x="80" y="19" text-anchor="middle" fill="#22D3EE">Spring Security</text>
+
+      <rect x="174" y="0" width="160" height="30" rx="7" fill="#171E3A" stroke="#3B82F6" stroke-opacity="0.55" />
+      <text x="254" y="19" text-anchor="middle" fill="#60A5FA">Microservices</text>
+
+      <rect x="348" y="0" width="136" height="30" rx="7" fill="#171E3A" stroke="#38BDF8" stroke-opacity="0.55" />
+      <text x="416" y="19" text-anchor="middle" fill="#38BDF8">Docker</text>
+
+      <rect x="498" y="0" width="176" height="30" rx="7" fill="#171E3A" stroke="#A855F7" stroke-opacity="0.55" />
+      <text x="586" y="19" text-anchor="middle" fill="#C084FC">System Design</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 136" width="100%" role="img" aria-label="Developer Quote">
+  <defs>
+    <linearGradient id="qBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B18" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="qBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <rect width="960" height="136" rx="14" fill="url(#qBg)" />
+  <rect x="1" y="1" width="958" height="134" rx="13" fill="none" stroke="#1E293B" stroke-width="1.4" />
+  <rect x="20" y="22" width="5" height="92" rx="2.5" fill="url(#qBar)" />
+
+  <text x="46" y="54" fill="#F1F5F9" font-size="18.5" font-weight="600" class="sans">
+    "First, solve the problem. Then, write the code — clean, resilient, and built to scale."
+  </text>
+  <text x="46" y="88" fill="#38BDF8" font-size="12.5" font-weight="600" class="mono">
+    // System.out.println("Keep learning. Keep shipping.");  —  John Johnson (adapted)
+  </text>
+</svg>
